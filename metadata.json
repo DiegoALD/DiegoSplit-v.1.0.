@@ -1,0 +1,6 @@
+{
+  "name": "DiegoSplit v.1.0",
+  "description": "Professional audio source separation tool. Split tracks into vocals, drums, bass, and instruments using advanced audio processing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
